@@ -2,6 +2,9 @@
 
 A minimal, premium-designed weather assistant using React, FastAPI, LangChain, and OpenRouter.
 
+## Demo Video
+[![Watch the video](https://img.shields.io/badge/YouTube-Video-red?style=for-the-badge&logo=youtube)](YOUR_VIDEO_LINK_HERE)
+
 ## Prerequisites
 - Node.js & npm (Download from [nodejs.org](https://nodejs.org/))
 - Python 3.8+ (Download from [python.org](https://www.python.org/))
@@ -61,3 +64,13 @@ A minimal, premium-designed weather assistant using React, FastAPI, LangChain, a
 - Node.js & npm
 - Python 3.8+
 - OpenRouter API Key (at least $1 balance recommended for stable free-tier routing).
+
+## Usage Examples
+
+### Input
+- "What's the weather in Pune?"
+- "Weather tokyo today"
+- "Is it cold in London?"
+
+### Output
+> Weather in Pune: 24.5°C, Wind: 12.3 km/h. It seems like a pleasant day in Pune!
