@@ -2,6 +2,8 @@
 
 A minimal, premium-designed weather assistant using React, FastAPI, LangChain, and OpenRouter.
 
+![Weather Forecast UI](./screenshot.png)
+
 ## Demo Video
 [![Watch the video](https://img.shields.io/badge/YouTube-Video-red?style=for-the-badge&logo=youtube)](YOUR_VIDEO_LINK_HERE)
 
